@@ -5,4 +5,4 @@
 - [Competition submission site](https://form.jotform.com/262153865166058)
 - [Examples of processing the REAL dataset](CHALLENGE/EXAMPLE.zip).
 - [Article preprint](https://doi.org/10.48550/arXiv.2606.05941)
-- [AGU 2026 poster](Crawford_BRUIT-FM_challenge_2026.pdf)
+- [AGU 2026 poster](Crawford_BRUIT-FM_challenge_2026_CMYK.pdf)

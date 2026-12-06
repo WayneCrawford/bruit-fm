@@ -1,54 +1,68 @@
-# An example of processing
+# NOISE REDUCTION CHALLENGE: REAL DATA
 
-Here are the results of processing the "REAL" Challenge dataset using [tiskitpy](https://tiskitpy.readthedocs.io).  The "REAL" dataset consists of 8 days of data, sampled at 1 sps, from the ARC-EN-SUB experiment near the RAINBOW hydrothermal field.
-There are lots of earthquakes and a relatively weak infragravity wave signal.
-Our processing codes are available with [the dataset](https://doi.org/10.5281/zenodo.17132828).
+The REAL Challenge dataset consists of 8 days of data from near the RAINBOW hydrothermal field (Mid-Atlantic Ridge, 36°N).
+It contains lots of local earthquakes and the infragravity wave signal is relatively weak.
+Data, our processing codes (using [tiskitpy](https://github.com/WayneCrawford/tiskitpy)) and results are [provided with the datasets](https://doi.org/10.5281/zenodo.17132828).
 
-A more detailed example of processing the same data is available [here](RAINBOW_details/README.md)
 
 ## Original data
-
-[run_original.py](RAINBOW_files/run_original.py)
 
 ### Waveforms
 
 ![Original waveforms](RAINBOW_files/plots/original.waveforms.png)
 
-### Compliance
+### Z Channel Probabilistic Power Spectral Density
 
-*Not enough coherence to calculate compliance*
+![Original Z-channel PPSD](RAINBOW_files/plots/original.Z-PPSD.png)
+
+### Z-H Coherence
+
+![Waveforms](RAINBOW_files/plots/original.ZHcoher.png)
+
+### Z-H Transfer function
+
+![Waveforms](RAINBOW_files/plots/original.ZHrf.png)
 
 
 
 ## After rotation and transfer function noise removal
 
-[run_tiskit.py](RAINBOW_files/run_tiskit.py)
+Code used: [run_clean.py](RAINBOW_files/run_clean.py)
 
-### Z Waveform
+### Z waveform comparison
 
-![Cleaned Z Waveform](RAINBOW_files/plots/tiskit.z_waveform.png)
+![Z waveforms](RAINBOW_files/plots/tiskit.z_compare.png)
 
-### Compliance
+### Z Power Spectral Density comparison
 
-![Cleaned Z Compliance](RAINBOW_files/plots/tiskit_compliance_Pa-1.png)
+![Cleaned PSDs](RAINBOW_files/plots/tiskit.sd_compare.png)
 
+### Best Z-H Coherence
 
+![Cleaned Coherence](RAINBOW_files/plots/tiskit.ZHcoher.png)
 
-### Manual select time spans to avoid
+### Best Compliance
 
-We get a better result if we manually identify glitches and other anomalous noise to avoid:
-
-[run_tiskit_avoid.py](RAINBOW_files/run_tiskit_avoid.py)
-
-#### Z Waveform
-
-![Manual Waveforms](RAINBOW_files/plots/tiskit-avoid.z_waveform.png)
-
-#### Compliance
-
-Compliance gets to higher frequencies, but is probably too low at the highest frequencies (not accounting for noise on pressure channel)
-
-![Manual Compliance](RAINBOW_files/plots/tiskit-avoid_compliance_Pa-1.png)
+![Cleaned Compliance](RAINBOW_files/plots/tiskit_compliance_Pa-1.png)
 
 
 
+## Cleaned, plus removal of manually identified glitches and other anomalies
+
+Code used: [run_tiskit_avoid.py](RAINBOW_files/run_tiskit_avoid.py)
+
+### Z waveform comparison
+
+![Z waveform comparison](RAINBOW_files/plots/tiskit-avoid.z_compare.png)
+
+### Z Power Spectral Density comparison
+
+![PSD comparison](RAINBOW_files/plots/tiskit-avoid.sd_compare.png)
+
+### Best Z-H Coherence
+
+![Coherence](RAINBOW_files/plots/tiskit-avoid.ZHcoher.png)
+
+### Best Compliance
+
+![Compliance](RAINBOW_files/plots/tiskit-avoid_compliance_Pa-1.png)

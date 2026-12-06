@@ -7,7 +7,8 @@ This is the point of entry for the BRUIT-FM project (project [ANR-21-CE01-0031](
 ## The BRUIT-FM open data Noise Reduction Challenge
 - [Description](challenge.md)
 - [The dataset](https://doi.org/10.5281/zenodo.17132828)
-- [Other links and a processing example](challenge_links_processing.md)
+- [Links](CHALLENGE/links.md)
+- [A processing example](CHALLENGE/processing_REAL.md)
 
 ## Ocean bottom seismology open datasets
 - [Interactive map of ocean-bottom networks](obs_map/)<br>

@@ -1,7 +1,7 @@
 # NOISE REDUCTION CHALLENGE: REAL DATA
 
 The REAL Challenge dataset consists of 8 days of data from near the RAINBOW hydrothermal field (Mid-Atlantic Ridge, 36°N).
-It contains lots of local earthquakes and the infragravity wave signal is relatively weak.
+It contains many local earthquakes and the infragravity wave signal is relatively weak.
 Data, our processing codes (using [tiskitpy](https://github.com/WayneCrawford/tiskitpy)) and results are [provided with the datasets](https://doi.org/10.5281/zenodo.17132828).
 
 

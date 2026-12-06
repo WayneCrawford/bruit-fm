@@ -58,6 +58,3 @@ Compliance gets to higher frequencies, but is probably too low at the highest fr
 
 
 ### More details available [here](CHALLENGE/RAINBOW_details/README.md)
-
-
-See [here](https://www.kaggle.com/competitions/the-bruit-fm-open-data-noise-reduction-challenge)
